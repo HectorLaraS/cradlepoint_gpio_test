@@ -1,0 +1,947 @@
+{
+    "account": "https://www.us0.cradlepointecm.com/api/v2/accounts/25634/",
+    "actual": [
+        {
+            "alerts": {
+                "snmp_traps": {
+                    "gpio_state_change": true
+                }
+            },
+            "dns": {
+                "mode": "static",
+                "servers": {
+                    "0": {
+                        "ip_address": "10.1.200.10"
+                    },
+                    "1": {
+                        "ip_address": "10.1.200.11"
+                    }
+                }
+            },
+            "ecm": {
+                "config_version": 15
+            },
+            "ethernet": {
+                "0": {
+                    "enabled": false,
+                    "link_speed": null
+                },
+                "1": {
+                    "enabled": false,
+                    "link_speed": null
+                },
+                "2": {
+                    "enabled": false,
+                    "link_speed": null
+                }
+            },
+            "firewall": {
+                "remote_admin": {
+                    "enabled": true,
+                    "secure_only": true,
+                    "secure_port": 443
+                },
+                "ssh_admin": {
+                    "remote_access": true
+                },
+                "wan_ping": true
+            },
+            "gre": {
+                "tunnels": {
+                    "0": {
+                        "_id_": "00000000-2a1e-3701-bfe0-1943a6a48e37",
+                        "dhcp_enabled": false,
+                        "enabled": false,
+                        "exception_route_mode": "route",
+                        "fail_back_to": "",
+                        "fail_over_to": "",
+                        "keep_alive_enabled": false,
+                        "keep_alive_period": 10,
+                        "keep_alive_retries": 3,
+                        "key": 101,
+                        "local_network": "0.0.0.0",
+                        "name": "CELLDMVPN",
+                        "nemo": false,
+                        "netmask": "255.255.255.0",
+                        "remote_gateway": "0.0.0.0",
+                        "remote_network": "0.0.0.0",
+                        "routes": [],
+                        "ttl": 64,
+                        "wan_dev": "disabled",
+                        "wan_trigger_field": "uid",
+                        "wan_trigger_predicate": "is",
+                        "wan_trigger_value": ""
+                    }
+                }
+            },
+            "lan": {
+                "0": {
+                    "dhcpd": {
+                        "dhcp6_mode": "static",
+                        "enabled": false,
+                        "lease6_time": 3600,
+                        "options": []
+                    },
+                    "ip6_mode": "none",
+                    "ip6_prefixlen": 64,
+                    "ip_address": "10.107.64.1",
+                    "name": "Local LAN",
+                    "netmask": "255.255.255.224",
+                    "passthrough_cycle_time": 10,
+                    "route_mode": "standard",
+                    "stp": {
+                        "priority": 32768
+                    },
+                    "vrrp": {
+                        "advert_int": 1,
+                        "auth_type": "none",
+                        "init_state": "master",
+                        "ipverify": {
+                            "test_id": ""
+                        },
+                        "priority": 100,
+                        "vrid": 10
+                    },
+                    "wired_8021x": {
+                        "eap": {
+                            "reauth_period": 3600
+                        },
+                        "radius": {
+                            "acct_servers": {
+                                "0": {
+                                    "ip_address": "127.0.0.1",
+                                    "mac": "00:00:00:00:00:00",
+                                    "port": 1813
+                                }
+                            },
+                            "auth_servers": {
+                                "0": {
+                                    "ip_address": "127.0.0.1",
+                                    "mac": "00:00:00:00:00:00",
+                                    "port": 1812
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "nemo": {
+                "ha_ip_address": "66.174.192.225",
+                "ha_spi": 256,
+                "ip_address": "1.2.3.4",
+                "netmask": "255.255.255.0"
+            },
+            "nhrp": {
+                "interfaces": {
+                    "0": {
+                        "enabled": false,
+                        "flags": {
+                            "non_caching": true,
+                            "redirect": true,
+                            "shortcut": true
+                        },
+                        "holding_time": 7200,
+                        "mappings": {
+                            "0": {
+                                "flags": {
+                                    "register": false
+                                },
+                                "mapping_time": 0,
+                                "nbma_server": "10.0.0.101",
+                                "protocol_address": "10.107.0.1",
+                                "protocol_netmask": "255.255.255.0",
+                                "retry_time": 10
+                            },
+                            "1": {
+                                "flags": {
+                                    "register": true
+                                },
+                                "mapping_time": 0,
+                                "nbma_server": "10.160.0.101",
+                                "protocol_address": "10.107.0.2",
+                                "protocol_netmask": "255.255.255.0",
+                                "retry_time": 10
+                            }
+                        },
+                        "multicast": "nhs",
+                        "name": "00000000-2a1e-3701-bfe0-1943a6a48e37",
+                        "shortcut_target": [],
+                        "vpn": ""
+                    }
+                }
+            },
+            "routing": {
+                "bgp": {
+                    "routers": {
+                        "0": {
+                            "asn": 65202,
+                            "ebgp_require_policy": false,
+                            "enabled": true,
+                            "multipath_relax": false,
+                            "name": "KCDCWAN-R1",
+                            "neighbors": {
+                                "0": {
+                                    "default_originate": false,
+                                    "disable_connected_check": false,
+                                    "dont_capability_negotiate": false,
+                                    "ip_address": "10.107.0.1",
+                                    "local_as_no_prepend": false,
+                                    "local_as_no_prepend_replace_as": false,
+                                    "next_hop_self": false,
+                                    "next_hop_self_all": false,
+                                    "no_community": false,
+                                    "override_capability": false,
+                                    "peer_group_mode": 0,
+                                    "remote_as": 65431,
+                                    "route_reflector_client": false,
+                                    "soft_reconfiguration": false,
+                                    "strict_capability_match": false
+                                },
+                                "1": {
+                                    "default_originate": false,
+                                    "disable_connected_check": false,
+                                    "dont_capability_negotiate": false,
+                                    "ip_address": "10.107.0.2",
+                                    "local_as_no_prepend": false,
+                                    "local_as_no_prepend_replace_as": false,
+                                    "next_hop_self": false,
+                                    "next_hop_self_all": false,
+                                    "no_community": false,
+                                    "override_capability": false,
+                                    "peer_group_mode": 0,
+                                    "remote_as": 65432,
+                                    "route_reflector_client": false,
+                                    "soft_reconfiguration": false,
+                                    "strict_capability_match": false
+                                }
+                            },
+                            "networks": [],
+                            "redistribute": {
+                                "0": {
+                                    "metric": null,
+                                    "route_map": null,
+                                    "type": "connected"
+                                }
+                            },
+                            "router_id": "1.2.3.4"
+                        }
+                    }
+                },
+                "route_map": {
+                    "0": {
+                        "_id_": "00000001-c568-3ca3-9b79-8f268788b2c7",
+                        "entry": {
+                            "0": {
+                                "desc": "PRIMARY",
+                                "matches": [],
+                                "order": 1,
+                                "permit": true,
+                                "sets": {
+                                    "0": {
+                                        "command": "as-path prepend",
+                                        "ipverify": {
+                                            "on_pass": false,
+                                            "test_id": ""
+                                        },
+                                        "param1": "65200 65200 65200",
+                                        "param2": ""
+                                    }
+                                }
+                            }
+                        },
+                        "name": "PRIMARY"
+                    },
+                    "1": {
+                        "_id_": "00010001-c568-3ca3-9b79-8f268788b2c7",
+                        "entry": {
+                            "0": {
+                                "desc": "SECONDARY",
+                                "matches": [],
+                                "order": 1,
+                                "permit": true,
+                                "sets": {
+                                    "0": {
+                                        "command": "as-path prepend",
+                                        "ipverify": {
+                                            "on_pass": false,
+                                            "test_id": ""
+                                        },
+                                        "param1": " 65200 65200 65200 65200",
+                                        "param2": ""
+                                    }
+                                }
+                            }
+                        },
+                        "name": "SECONDARY"
+                    }
+                }
+            },
+            "system": {
+                "admin": {
+                    "enable_login_banner": true,
+                    "product_name": "IBR900-600M",
+                    "reboot_count": {
+                        "enabled": true
+                    },
+                    "secure_only": true
+                },
+                "adv_auth": {
+                    "lockout_attempts": 6,
+                    "mode": "tacacs",
+                    "tacacs": {
+                        "secret": "*",
+                        "secret2": "*",
+                        "server": "10.250.68.16",
+                        "server2": "10.190.68.16"
+                    }
+                },
+                "asset_id": "10.110.34.70",
+                "desc": "DOT 746-633C",
+                "gpio_actions": {
+                    "pin": {
+                        "0": {
+                            "alert_state": "both"
+                        },
+                        "2": {
+                            "alert_state": "both",
+                            "current_action": "out_action_high",
+                            "direction": "out",
+                            "enabled": true,
+                            "gpio_name": "Power reset relay",
+                            "high_state_name": "Reset off",
+                            "low_state_name": "Reset on"
+                        },
+                        "3": {
+                            "alert_state": "both",
+                            "debounce": 600,
+                            "enabled": true,
+                            "gpio_name": "Line power",
+                            "high_state_name": "Power off",
+                            "low_state_name": "Power on"
+                        },
+                        "4": {
+                            "alert_state": "both",
+                            "debounce": 600,
+                            "enabled": true,
+                            "gpio_name": "Battery voltage",
+                            "high_state_name": "Bad",
+                            "low_state_name": "Good"
+                        }
+                    }
+                },
+                "gps": {
+                    "enabled": true
+                },
+                "local_domain": "kcs.kcsr.corp",
+                "logging": {
+                    "remoteLogging": {
+                        "enabled": true,
+                        "serverAddr": "10.1.59.35",
+                        "system_id": true
+                    }
+                },
+                "ntp": {
+                    "server": "time.nist.gov"
+                },
+                "sensors": {
+                    "alerts": {
+                        "min": -30
+                    }
+                },
+                "serial": {
+                    "server": {
+                        "wan": true
+                    }
+                },
+                "snmp": {
+                    "enabled": true,
+                    "get_community": "*",
+                    "persisted_config": "#",
+                    "set_community": "*",
+                    "snmp_on_wan": true,
+                    "snmp_version": "SNMPv2c",
+                    "sys_contact": "KCS Networking",
+                    "trap_address": "10.1.59.77",
+                    "trap_community": "Kc5rRO5nm9",
+                    "traps_enabled": true
+                },
+                "system_id": "Rosenberg - 957.41 - CR 4082",
+                "timezone": "+6",
+                "ui_activated": true
+            },
+            "vlan": {
+                "0": {
+                    "mode": "lan",
+                    "ports": {
+                        "0": {
+                            "port": 1
+                        },
+                        "1": {
+                            "_id_": "00000001-b0bb-3d61-ba7e-8e2f977fbcfe",
+                            "mode": "untagged",
+                            "port": 2
+                        }
+                    },
+                    "uid": "lan",
+                    "vid": 2
+                },
+                "1": {
+                    "mode": "wan",
+                    "uid": "wan",
+                    "vid": 1
+                }
+            },
+            "vpn": {
+                "adv_settings": {
+                    "allow_aggressive_psk": true
+                }
+            },
+            "wlan": {
+                "radio": {
+                    "0": {
+                        "enabled": false
+                    },
+                    "1": {
+                        "enabled": false
+                    }
+                }
+            }
+        },
+        [
+            [
+                "vlan",
+                1,
+                "ports",
+                1
+            ],
+            [
+                "vlan",
+                1,
+                "ports",
+                0
+            ],
+            [
+                "security",
+                "zfw",
+                "zones",
+                4
+            ],
+            [
+                "security",
+                "zfw",
+                "forwardings",
+                3
+            ],
+            [
+                "security",
+                "zfw",
+                "forwardings",
+                2
+            ],
+            [
+                "lan",
+                1
+            ],
+            [
+                "lan",
+                0,
+                "devices",
+                2
+            ],
+            [
+                "lan",
+                0,
+                "devices",
+                1
+            ]
+        ]
+    ],
+    "configuration": [
+        {
+            "system": {
+                "admin": {
+                    "product_name": "IBR900-600M"
+                },
+                "asset_id": "10.110.34.70",
+                "desc": "DOT 746-633C",
+                "ntp": {
+                    "server": "time.nist.gov"
+                },
+                "snmp": {
+                    "persisted_config": "#"
+                },
+                "system_id": "Rosenberg - 957.41 - CR 4082",
+                "ui_activated": true
+            }
+        },
+        []
+    ],
+    "id": "2819617",
+    "pending": [
+        {},
+        []
+    ],
+    "resource_uri": "https://www.us0.cradlepointecm.com/api/v2/configuration_managers/2819617/",
+    "router": "https://www.us0.cradlepointecm.com/api/v2/routers/2814126/",
+    "suspended": false,
+    "synched": true,
+    "target": [
+        {
+            "alerts": {
+                "snmp_traps": {
+                    "gpio_state_change": true
+                }
+            },
+            "dns": {
+                "mode": "static",
+                "servers": {
+                    "0": {
+                        "ip_address": "10.1.200.10"
+                    },
+                    "1": {
+                        "ip_address": "10.1.200.11"
+                    }
+                }
+            },
+            "ecm": {
+                "config_version": 15
+            },
+            "ethernet": {
+                "0": {
+                    "enabled": false,
+                    "link_speed": null
+                },
+                "1": {
+                    "enabled": false,
+                    "link_speed": null
+                },
+                "2": {
+                    "enabled": false,
+                    "link_speed": null
+                }
+            },
+            "firewall": {
+                "remote_admin": {
+                    "enabled": true,
+                    "secure_only": true,
+                    "secure_port": 443
+                },
+                "ssh_admin": {
+                    "remote_access": true
+                },
+                "wan_ping": true
+            },
+            "gre": {
+                "tunnels": {
+                    "00000000-2a1e-3701-bfe0-1943a6a48e37": {
+                        "_id_": "00000000-2a1e-3701-bfe0-1943a6a48e37",
+                        "dhcp_enabled": false,
+                        "enabled": false,
+                        "exception_route_mode": "route",
+                        "fail_back_to": "",
+                        "fail_over_to": "",
+                        "keep_alive_enabled": false,
+                        "keep_alive_period": 10,
+                        "keep_alive_retries": 3,
+                        "key": 101,
+                        "local_network": "0.0.0.0",
+                        "name": "CELLDMVPN",
+                        "nemo": false,
+                        "netmask": "255.255.255.0",
+                        "remote_gateway": "0.0.0.0",
+                        "remote_network": "0.0.0.0",
+                        "routes": [],
+                        "ttl": 64,
+                        "wan_dev": "disabled",
+                        "wan_trigger_field": "uid",
+                        "wan_trigger_predicate": "is",
+                        "wan_trigger_value": ""
+                    }
+                }
+            },
+            "lan": {
+                "00000000-0d93-319d-8220-4a1fb0372b51": {
+                    "_id_": "00000000-0d93-319d-8220-4a1fb0372b51",
+                    "dhcpd": {
+                        "dhcp6_mode": "static",
+                        "enabled": false,
+                        "lease6_time": 3600,
+                        "options": []
+                    },
+                    "ip6_mode": "none",
+                    "ip6_prefixlen": 64,
+                    "ip_address": "10.107.64.1",
+                    "name": "Local LAN",
+                    "netmask": "255.255.255.224",
+                    "passthrough_cycle_time": 10,
+                    "route_mode": "standard",
+                    "stp": {
+                        "priority": 32768
+                    },
+                    "vrrp": {
+                        "advert_int": 1,
+                        "auth_type": "none",
+                        "init_state": "master",
+                        "ipverify": {
+                            "test_id": ""
+                        },
+                        "priority": 100,
+                        "vrid": 10
+                    },
+                    "wired_8021x": {
+                        "eap": {
+                            "reauth_period": 3600
+                        },
+                        "radius": {
+                            "acct_servers": {
+                                "0": {
+                                    "ip_address": "127.0.0.1",
+                                    "mac": "00:00:00:00:00:00",
+                                    "port": 1813
+                                }
+                            },
+                            "auth_servers": {
+                                "0": {
+                                    "ip_address": "127.0.0.1",
+                                    "mac": "00:00:00:00:00:00",
+                                    "port": 1812
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "nemo": {
+                "ha_ip_address": "66.174.192.225",
+                "ha_spi": 256,
+                "ip_address": "1.2.3.4",
+                "netmask": "255.255.255.0"
+            },
+            "nhrp": {
+                "interfaces": {
+                    "0": {
+                        "enabled": false,
+                        "flags": {
+                            "non_caching": true,
+                            "redirect": true,
+                            "shortcut": true
+                        },
+                        "holding_time": 7200,
+                        "mappings": {
+                            "0": {
+                                "flags": {
+                                    "register": false
+                                },
+                                "mapping_time": 0,
+                                "nbma_server": "10.0.0.101",
+                                "protocol_address": "10.107.0.1",
+                                "protocol_netmask": "255.255.255.0",
+                                "retry_time": 10
+                            },
+                            "1": {
+                                "flags": {
+                                    "register": true
+                                },
+                                "mapping_time": 0,
+                                "nbma_server": "10.160.0.101",
+                                "protocol_address": "10.107.0.2",
+                                "protocol_netmask": "255.255.255.0",
+                                "retry_time": 10
+                            }
+                        },
+                        "multicast": "nhs",
+                        "name": "00000000-2a1e-3701-bfe0-1943a6a48e37",
+                        "shortcut_target": [],
+                        "vpn": ""
+                    }
+                }
+            },
+            "routing": {
+                "bgp": {
+                    "routers": {
+                        "0": {
+                            "asn": 65202,
+                            "ebgp_require_policy": false,
+                            "enabled": true,
+                            "multipath_relax": false,
+                            "name": "KCDCWAN-R1",
+                            "neighbors": {
+                                "0": {
+                                    "default_originate": false,
+                                    "disable_connected_check": false,
+                                    "dont_capability_negotiate": false,
+                                    "ip_address": "10.107.0.1",
+                                    "local_as_no_prepend": false,
+                                    "local_as_no_prepend_replace_as": false,
+                                    "next_hop_self": false,
+                                    "next_hop_self_all": false,
+                                    "no_community": false,
+                                    "override_capability": false,
+                                    "peer_group_mode": 0,
+                                    "remote_as": 65431,
+                                    "route_reflector_client": false,
+                                    "soft_reconfiguration": false,
+                                    "strict_capability_match": false
+                                },
+                                "1": {
+                                    "default_originate": false,
+                                    "disable_connected_check": false,
+                                    "dont_capability_negotiate": false,
+                                    "ip_address": "10.107.0.2",
+                                    "local_as_no_prepend": false,
+                                    "local_as_no_prepend_replace_as": false,
+                                    "next_hop_self": false,
+                                    "next_hop_self_all": false,
+                                    "no_community": false,
+                                    "override_capability": false,
+                                    "peer_group_mode": 0,
+                                    "remote_as": 65432,
+                                    "route_reflector_client": false,
+                                    "soft_reconfiguration": false,
+                                    "strict_capability_match": false
+                                }
+                            },
+                            "networks": [],
+                            "redistribute": {
+                                "0": {
+                                    "metric": null,
+                                    "route_map": null,
+                                    "type": "connected"
+                                }
+                            },
+                            "router_id": "1.2.3.4"
+                        }
+                    }
+                },
+                "route_map": {
+                    "00000001-c568-3ca3-9b79-8f268788b2c7": {
+                        "_id_": "00000001-c568-3ca3-9b79-8f268788b2c7",
+                        "entry": {
+                            "0": {
+                                "desc": "PRIMARY",
+                                "matches": [],
+                                "order": 1,
+                                "permit": true,
+                                "sets": {
+                                    "0": {
+                                        "command": "as-path prepend",
+                                        "ipverify": {
+                                            "on_pass": false,
+                                            "test_id": ""
+                                        },
+                                        "param1": "65200 65200 65200",
+                                        "param2": ""
+                                    }
+                                }
+                            }
+                        },
+                        "name": "PRIMARY"
+                    },
+                    "00010001-c568-3ca3-9b79-8f268788b2c7": {
+                        "_id_": "00010001-c568-3ca3-9b79-8f268788b2c7",
+                        "entry": {
+                            "0": {
+                                "desc": "SECONDARY",
+                                "matches": [],
+                                "order": 1,
+                                "permit": true,
+                                "sets": {
+                                    "0": {
+                                        "command": "as-path prepend",
+                                        "ipverify": {
+                                            "on_pass": false,
+                                            "test_id": ""
+                                        },
+                                        "param1": " 65200 65200 65200 65200",
+                                        "param2": ""
+                                    }
+                                }
+                            }
+                        },
+                        "name": "SECONDARY"
+                    }
+                }
+            },
+            "system": {
+                "admin": {
+                    "enable_login_banner": true,
+                    "product_name": "IBR900-600M",
+                    "reboot_count": {
+                        "enabled": true
+                    },
+                    "secure_only": true
+                },
+                "adv_auth": {
+                    "lockout_attempts": 6,
+                    "mode": "tacacs",
+                    "tacacs": {
+                        "secret": "*",
+                        "secret2": "*",
+                        "server": "10.250.68.16",
+                        "server2": "10.190.68.16"
+                    }
+                },
+                "asset_id": "10.110.34.70",
+                "desc": "DOT 746-633C",
+                "gpio_actions": {
+                    "pin": {
+                        "0": {
+                            "alert_state": "both"
+                        },
+                        "2": {
+                            "alert_state": "both",
+                            "current_action": "out_action_high",
+                            "direction": "out",
+                            "enabled": true,
+                            "gpio_name": "Power reset relay",
+                            "high_state_name": "Reset off",
+                            "low_state_name": "Reset on"
+                        },
+                        "3": {
+                            "alert_state": "both",
+                            "debounce": 600,
+                            "enabled": true,
+                            "gpio_name": "Line power",
+                            "high_state_name": "Power off",
+                            "low_state_name": "Power on"
+                        },
+                        "4": {
+                            "alert_state": "both",
+                            "debounce": 600,
+                            "enabled": true,
+                            "gpio_name": "Battery voltage",
+                            "high_state_name": "Bad",
+                            "low_state_name": "Good"
+                        }
+                    }
+                },
+                "gps": {
+                    "enabled": true
+                },
+                "local_domain": "kcs.kcsr.corp",
+                "logging": {
+                    "remoteLogging": {
+                        "enabled": true,
+                        "serverAddr": "10.1.59.35",
+                        "system_id": true
+                    }
+                },
+                "ntp": {
+                    "server": "time.nist.gov"
+                },
+                "sensors": {
+                    "alerts": {
+                        "min": -30
+                    }
+                },
+                "serial": {
+                    "server": {
+                        "wan": true
+                    }
+                },
+                "snmp": {
+                    "enabled": true,
+                    "get_community": "*",
+                    "persisted_config": "#",
+                    "set_community": "*",
+                    "snmp_on_wan": true,
+                    "snmp_version": "SNMPv2c",
+                    "sys_contact": "KCS Networking",
+                    "trap_address": "10.1.59.77",
+                    "trap_community": "Kc5rRO5nm9",
+                    "traps_enabled": true
+                },
+                "system_id": "Rosenberg - 957.41 - CR 4082",
+                "timezone": "+6",
+                "ui_activated": true
+            },
+            "vlan": {
+                "0": {
+                    "mode": "lan",
+                    "ports": {
+                        "00000000-4481-48b0-809a-b9f4825ae3ba": {
+                            "_id_": "00000000-4481-48b0-809a-b9f4825ae3ba",
+                            "port": 1
+                        },
+                        "00000001-b0bb-3d61-ba7e-8e2f977fbcfe": {
+                            "_id_": "00000001-b0bb-3d61-ba7e-8e2f977fbcfe",
+                            "mode": "untagged",
+                            "port": 2
+                        }
+                    },
+                    "uid": "lan",
+                    "vid": 2
+                },
+                "1": {
+                    "mode": "wan",
+                    "uid": "wan",
+                    "vid": 1
+                }
+            },
+            "vpn": {
+                "adv_settings": {
+                    "allow_aggressive_psk": true
+                }
+            },
+            "wlan": {
+                "radio": {
+                    "0": {
+                        "enabled": false
+                    },
+                    "1": {
+                        "enabled": false
+                    }
+                }
+            }
+        },
+        [
+            [
+                "vlan",
+                1,
+                "ports",
+                "00000001-c51b-44bc-b2a3-9da3679b2b23"
+            ],
+            [
+                "vlan",
+                1,
+                "ports",
+                "00000000-c51b-44bc-b2a3-9da3679b2b23"
+            ],
+            [
+                "security",
+                "zfw",
+                "zones",
+                "00000004-695c-3d87-95cb-d0ee2029d0b5"
+            ],
+            [
+                "security",
+                "zfw",
+                "forwardings",
+                "00000003-9532-3d3e-968c-e2f54a0cad18"
+            ],
+            [
+                "security",
+                "zfw",
+                "forwardings",
+                "00000002-9532-3d3e-968c-e2f54a0cad18"
+            ],
+            [
+                "lan",
+                "00000001-0d93-319d-8220-4a1fb0372b51"
+            ],
+            [
+                "lan",
+                "00000000-0d93-319d-8220-4a1fb0372b51",
+                "devices",
+                2
+            ],
+            [
+                "lan",
+                "00000000-0d93-319d-8220-4a1fb0372b51",
+                "devices",
+                1
+            ]
+        ]
+    ],
+    "version_number": 15
+}
